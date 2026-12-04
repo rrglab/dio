@@ -1,3 +1,19 @@
-# Agent instructions
+# Agent entry point — dio
 
-Read README.md. Run the documented tests and demo. Record exact revision and results. Use synthetic data only; keep credentials, private datasets, production configuration and protected research out of this repository. Evidence, validation and simulation are not proof of truth or permission to execute.
+`src/validate.py` checks relationship and evidence bundles against `contracts/`; use `fixtures/valid-case.json` for a synthetic example. Read [README.md](README.md) for project scope.
+
+## Verify locally
+
+Use Python 3.11+ from a clean checkout. Run only the fixture commands below; report the exact revision, results and any skips.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python src/validate.py fixtures/valid-case.json
+```
+
+## Boundaries
+
+Keep evidence references and assertions distinct. Signature and structural validity establish integrity relative to a trusted key, not truth, identity, causality, or legal approval.
