@@ -1,0 +1,18 @@
+{
+  "contract_version": "dio.chain.v1",
+  "artifacts": {
+    "ingest": {
+      "path": "valid-ingest-envelope.json",
+      "sha256": "77352785518aef1eeefeb57966732488b2dc7ae1bd988fe9b9b44703ef663041"
+    },
+    "graph": {
+      "path": "valid-graph.json",
+      "sha256": "77317fddc67ef3c3f340f82a072c2a76d179c037a39abf5098c23c28eea36e3a"
+    },
+    "publication": {
+      "path": "valid-publication-bundle.json",
+      "sha256": "9efc77f679314ea0dc19ff8dc8c04ca469f1d12fae2028807cc9bc5d7f63c0b0"
+    }
+  },
+  "expected_export_sha256": "b587efaa686607d176f665e1db7418ae73b0062de6a3e508258529c4b4b0ad35"
+}

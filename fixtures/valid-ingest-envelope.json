@@ -1,0 +1,15 @@
+{
+  "contract_version": "dio.ingest.v1",
+  "source": {
+    "adapter": "stortinget-journal",
+    "source_type": "public_record",
+    "locator": "stortinget://journal/2026-001"
+  },
+  "captured_at": "2026-07-26T11:35:00Z",
+  "payload": {
+    "title": "Stortinget journal",
+    "record_id": "2026-001",
+    "text": "Meeting  with   ministry"
+  },
+  "payload_sha256": "ed4806a23f77285198bcf1cf43c362233620b3bd1e3f5504f714842b6d63681f"
+}

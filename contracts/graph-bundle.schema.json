@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reht.example/dio/graph-bundle.schema.json",
+  "title": "DIO Graph Bundle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "actors", "evidence", "edges"],
+  "properties": {
+    "contract_version": {"const": "dio.graph.v1"},
+    "actors": {"type": "array", "items": {"type": "object"}},
+    "evidence": {"type": "array", "items": {"type": "object"}},
+    "edges": {"type": "array", "items": {"type": "object"}}
+  }
+}

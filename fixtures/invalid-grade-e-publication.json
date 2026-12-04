@@ -1,0 +1,21 @@
+{
+  "contract_version": "dio-contracts-0.1.0",
+  "actors": [],
+  "evidence": [],
+  "edges": [],
+  "assessments": [
+    {
+      "assessment_id": "assessment_3333333333333333333333333333333333333333333333333333333333333333",
+      "subject_refs": ["actor_4444444444444444444444444444444444444444444444444444444444444444"],
+      "statement_type": "misconduct",
+      "statement": "Intentionally invalid Grade E publication claim.",
+      "evidence_refs": ["evidence_5555555555555555555555555555555555555555555555555555555555555555"],
+      "evidence_grade": "E",
+      "uncertainty": {"method": "unsupported", "low": 0.0, "point": 0.1, "high": 0.9},
+      "source_coverage": {"covered_channels": [], "known_gaps": ["All material evidence is missing."]},
+      "gate_status": {"vaig": "not_run", "reht": "not_run", "human_review": "pending", "legal_editorial_review": "pending"},
+      "correction_path": "mailto:corrections@example.invalid"
+    }
+  ],
+  "publication_receipts": []
+}

@@ -1,0 +1,30 @@
+{
+  "contract_version": "dio.publication.v1",
+  "graph_id": "graph_1111111111111111111111111111111111111111111111111111111111111111",
+  "assessments": [
+    {
+      "id": "assessment_9b32fec2ee1e84d2a43a638a1d6cb5391736fbdb0ac2f5cb3633cab1cd60553a",
+      "edge_id": "edge_1111111111111111111111111111111111111111111111111111111111111111",
+      "claim_type": "association",
+      "statement": "Documented meeting between the actors.",
+      "evidence_grade": "E",
+      "uncertainty": {"lower": 0.2, "upper": 0.8},
+      "source_coverage": 0.2,
+      "serious": false,
+      "supersedes": null
+    }
+  ],
+  "receipts": [
+    {
+      "id": "receipt_1a1a3ba9b7385ee8d90967342696de0fa32904a695e0ce2acdd99a945d7e4a6e",
+      "assessment_id": "assessment_9b32fec2ee1e84d2a43a638a1d6cb5391736fbdb0ac2f5cb3633cab1cd60553a",
+      "decision": "ALLOW",
+      "vaig": "PASS",
+      "reht": "CLEARED",
+      "human_approved": true,
+      "legal_editorial_approved": true,
+      "published_at": "2026-07-26T11:50:00Z",
+      "correction_path": "mailto:corrections@example.org"
+    }
+  ]
+}

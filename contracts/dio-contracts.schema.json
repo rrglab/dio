@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reht.example/schemas/dio-contracts.schema.json",
+  "title": "DIO Canonical Contracts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "actors", "evidence", "edges", "assessments", "publication_receipts"],
+  "properties": {
+    "contract_version": {"const": "dio-contracts-0.1.0"},
+    "actors": {"type": "array"},
+    "evidence": {"type": "array"},
+    "edges": {"type": "array"},
+    "assessments": {"type": "array"},
+    "publication_receipts": {"type": "array"}
+  },
+  "$defs": {
+    "identifier": {"type": "string", "pattern": "^(actor|evidence|edge|assessment|receipt)_[a-f0-9]{64}$"},
+    "evidence_grade": {"type": "string", "enum": ["A", "B", "C", "D", "E"]},
+    "public_evidence_grade": {"type": "string", "enum": ["A", "B", "C", "D"]}
+  }
+}

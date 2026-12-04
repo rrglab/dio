@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reht.example/dio/publication-bundle.schema.json",
+  "title": "DIO Publication Bundle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "graph_id", "assessments", "receipts"],
+  "properties": {
+    "contract_version": {"const": "dio.publication.v1"},
+    "graph_id": {"type": "string", "pattern": "^graph_[a-f0-9]{64}$"},
+    "assessments": {"type": "array", "items": {"type": "object"}},
+    "receipts": {"type": "array", "items": {"type": "object"}}
+  }
+}

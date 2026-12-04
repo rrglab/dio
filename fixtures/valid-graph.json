@@ -1,0 +1,36 @@
+{
+  "contract_version": "dio.graph.v1",
+  "actors": [
+    {
+      "id": "actor_0dd1e4681ba5cc565de8f2ca5e6497985d493791ebeb8a297033d2d9b27ba726",
+      "type": "organisation",
+      "name": "Example Foundation",
+      "aliases": ["EF"]
+    },
+    {
+      "id": "actor_da1930d4f6da8fde696347dceff303ee226b47e5ff24dcd1f76c8d095002bc8e",
+      "type": "person",
+      "name": "Example Minister",
+      "aliases": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence_2c5bfb3ee9f0fd8c9621f4081596ea47ddd45849abc75f1fe0bbb9b74a7441db",
+      "source_locator": "public://record/1",
+      "grade": "A",
+      "summary": "Documented meeting record",
+      "payload_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_5284820d7b96c3679428fa3a37c70844e8e560d1f9efc269d0ce0d75393b616c",
+      "type": "met",
+      "from_actor": "actor_0dd1e4681ba5cc565de8f2ca5e6497985d493791ebeb8a297033d2d9b27ba726",
+      "to_actor": "actor_da1930d4f6da8fde696347dceff303ee226b47e5ff24dcd1f76c8d095002bc8e",
+      "evidence_refs": ["evidence_2c5bfb3ee9f0fd8c9621f4081596ea47ddd45849abc75f1fe0bbb9b74a7441db"],
+      "observed_at": "2026-07-01"
+    }
+  ]
+}

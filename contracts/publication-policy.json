@@ -1,0 +1,22 @@
+{
+  "policy_version": "dio-publication-policy-0.1.0",
+  "default": "DENY",
+  "rules": {
+    "observation": {"minimum_grade": "D", "required_gates": ["VAIG_PASS"]},
+    "association": {"minimum_grade": "C", "required_gates": ["VAIG_PASS", "REHT_CLEAR"]},
+    "agenda_effect": {"minimum_grade": "B", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED"]},
+    "decision_influence": {"minimum_grade": "B", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED", "LEGAL_EDITORIAL_APPROVED"]},
+    "causation": {"minimum_grade": "A", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED", "LEGAL_EDITORIAL_APPROVED"]},
+    "hidden_funding": {"minimum_grade": "A", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED", "LEGAL_EDITORIAL_APPROVED", "RIGHT_OF_REPLY_COMPLETED"]},
+    "improper_influence": {"minimum_grade": "A", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED", "LEGAL_EDITORIAL_APPROVED", "RIGHT_OF_REPLY_COMPLETED"]},
+    "misconduct": {"minimum_grade": "A", "required_gates": ["VAIG_PASS", "REHT_CLEAR", "HUMAN_APPROVED", "LEGAL_EDITORIAL_APPROVED", "RIGHT_OF_REPLY_COMPLETED"]}
+  },
+  "prohibited_single_source_inferences": [
+    "text_similarity_to_causation",
+    "temporal_sequence_to_causation",
+    "sponsorship_to_control",
+    "meeting_access_to_decision_power",
+    "shared_language_to_coordination"
+  ],
+  "correction_model": "append_only_superseding_receipt"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://reht.example/dio/ingest-envelope.schema.json",
+  "title": "DIO Ingest Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract_version", "source", "captured_at", "payload", "payload_sha256"],
+  "properties": {
+    "contract_version": {"const": "dio.ingest.v1"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["adapter", "source_type", "locator"],
+      "properties": {
+        "adapter": {"type": "string", "minLength": 1},
+        "source_type": {"enum": ["public_record", "meeting_record", "media", "conference", "social", "financial_record", "other"]},
+        "locator": {"type": "string", "minLength": 1}
+      }
+    },
+    "captured_at": {"type": "string", "format": "date-time"},
+    "payload": {"type": "object"},
+    "payload_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "collector_receipt": {"type": "string", "pattern": "^receipt_[a-f0-9]{64}$"}
+  }
+}

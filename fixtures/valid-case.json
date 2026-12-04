@@ -1,0 +1,71 @@
+{
+  "contract_version": "dio-contracts-0.1.0",
+  "actors": [
+    {
+      "actor_id": "actor_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "actor_type": "association",
+      "display_name": "Example Association",
+      "aliases": [],
+      "source_refs": ["https://example.invalid/actor"]
+    },
+    {
+      "actor_id": "actor_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "actor_type": "public_body",
+      "display_name": "Example Directorate",
+      "aliases": [],
+      "source_refs": ["https://example.invalid/body"]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "evidence_cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "source_ref": "https://example.invalid/journal",
+      "source_type": "journal_entry",
+      "retrieved_at": "2026-07-26T05:40:00Z",
+      "content_hash": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "grade": "B",
+      "supports": ["A meeting was recorded."],
+      "limitations": ["No causal effect is established."]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge_eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "from_actor_id": "actor_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "to_actor_id": "actor_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "edge_type": "meets",
+      "observed_at": "2026-06-01T08:00:00Z",
+      "evidence_refs": ["evidence_cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"],
+      "evidence_grade": "B",
+      "causal_claim": false
+    }
+  ],
+  "assessments": [
+    {
+      "assessment_id": "assessment_ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "subject_refs": [
+        "actor_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "actor_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      ],
+      "statement_type": "observation",
+      "statement": "A public record documents a meeting between the actors.",
+      "evidence_refs": ["evidence_cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"],
+      "evidence_grade": "B",
+      "uncertainty": {"method": "direct-record", "low": 0.95, "point": 0.99, "high": 1.0},
+      "source_coverage": {"covered_channels": ["journal"], "known_gaps": ["No minutes available."]},
+      "gate_status": {"vaig": "pass", "reht": "cleared", "human_review": "not_required", "legal_editorial_review": "not_required"},
+      "correction_path": "mailto:corrections@example.invalid"
+    }
+  ],
+  "publication_receipts": [
+    {
+      "receipt_id": "receipt_1111111111111111111111111111111111111111111111111111111111111111",
+      "assessment_id": "assessment_ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "published_at": "2026-07-26T05:41:00Z",
+      "decision": "ALLOW",
+      "constraints": ["Do not characterize the meeting as causal evidence."],
+      "evidence_grade": "B",
+      "chain_hash": "sha256:2222222222222222222222222222222222222222222222222222222222222222"
+    }
+  ]
+}
